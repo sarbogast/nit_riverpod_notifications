@@ -7,7 +7,7 @@ part of 'nit_notifications_state.dart';
 // **************************************************************************
 
 String _$nitNotificationsStateHash() =>
-    r'ccc211b0dbee878426675022e717b93c7c4ed81b';
+    r'9d0655fbb5f0d0fe8beb3f0ef8a177d9e7c7719e';
 
 /// Copied from Dart SDK
 class _SystemHash {
@@ -158,6 +158,8 @@ class NitNotificationsStateProvider extends NotifierProviderImpl<
   }
 }
 
+@Deprecated('Will be removed in 3.0. Use Ref instead')
+// ignore: unused_element
 mixin NitNotificationsStateRef
     on NotifierProviderRef<NitNotificationsStateModel> {
   /// The parameter `t` of this provider.
@@ -173,4 +175,4 @@ class _NitNotificationsStateProviderElement extends NotifierProviderElement<
   Type get t => (origin as NitNotificationsStateProvider).t;
 }
 // ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member
+// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package

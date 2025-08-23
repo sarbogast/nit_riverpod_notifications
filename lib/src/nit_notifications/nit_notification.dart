@@ -3,8 +3,8 @@ import 'package:flash/flash_helper.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'nit_notification_types_enum.dart';
 import 'nit_default_flash_widget.dart';
+import 'nit_notification_types_enum.dart';
 
 class NitNotification {
   const NitNotification(this.type, this.text, {this.onTap, this.position});
@@ -22,11 +22,10 @@ class NitNotification {
       : type = NitNotificationTypesEnum.success;
 
   static Future<bool?> showNotificationFlash(
-    BuildContext context,
-    NitNotification notification,
-  ) {
+      BuildContext context, NitNotification notification,
+      {Duration? duration}) {
     return context.showFlash<bool>(
-      duration: const Duration(seconds: 3),
+      duration: duration ?? const Duration(seconds: 3),
       builder: (context, controller) {
         return Consumer(
           builder: (context, ref, _) {

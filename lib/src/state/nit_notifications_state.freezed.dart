@@ -17,8 +17,11 @@ final _privateConstructorUsedError = UnsupportedError(
 /// @nodoc
 mixin _$NitNotificationsStateModel {
   Object? get message => throw _privateConstructorUsedError;
+  Duration? get duration => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $NitNotificationsStateModelCopyWith<NitNotificationsStateModel>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -30,7 +33,7 @@ abstract class $NitNotificationsStateModelCopyWith<$Res> {
       _$NitNotificationsStateModelCopyWithImpl<$Res,
           NitNotificationsStateModel>;
   @useResult
-  $Res call({Object? message});
+  $Res call({Object? message, Duration? duration});
 }
 
 /// @nodoc
@@ -44,13 +47,20 @@ class _$NitNotificationsStateModelCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
     Object? message = freezed,
+    Object? duration = freezed,
   }) {
     return _then(_value.copyWith(
       message: freezed == message ? _value.message : message,
+      duration: freezed == duration
+          ? _value.duration
+          : duration // ignore: cast_nullable_to_non_nullable
+              as Duration?,
     ) as $Val);
   }
 }
@@ -64,7 +74,7 @@ abstract class _$$NitNotificationsStateModelImplCopyWith<$Res>
       __$$NitNotificationsStateModelImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call({Object? message});
+  $Res call({Object? message, Duration? duration});
 }
 
 /// @nodoc
@@ -77,13 +87,20 @@ class __$$NitNotificationsStateModelImplCopyWithImpl<$Res>
       $Res Function(_$NitNotificationsStateModelImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
     Object? message = freezed,
+    Object? duration = freezed,
   }) {
     return _then(_$NitNotificationsStateModelImpl(
       message: freezed == message ? _value.message : message,
+      duration: freezed == duration
+          ? _value.duration
+          : duration // ignore: cast_nullable_to_non_nullable
+              as Duration?,
     ));
   }
 }
@@ -91,14 +108,16 @@ class __$$NitNotificationsStateModelImplCopyWithImpl<$Res>
 /// @nodoc
 
 class _$NitNotificationsStateModelImpl implements _NitNotificationsStateModel {
-  const _$NitNotificationsStateModelImpl({this.message});
+  const _$NitNotificationsStateModelImpl({this.message, this.duration});
 
   @override
   final Object? message;
+  @override
+  final Duration? duration;
 
   @override
   String toString() {
-    return 'NitNotificationsStateModel(message: $message)';
+    return 'NitNotificationsStateModel(message: $message, duration: $duration)';
   }
 
   @override
@@ -106,14 +125,18 @@ class _$NitNotificationsStateModelImpl implements _NitNotificationsStateModel {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$NitNotificationsStateModelImpl &&
-            const DeepCollectionEquality().equals(other.message, message));
+            const DeepCollectionEquality().equals(other.message, message) &&
+            (identical(other.duration, duration) ||
+                other.duration == duration));
   }
 
   @override
-  int get hashCode =>
-      Object.hash(runtimeType, const DeepCollectionEquality().hash(message));
+  int get hashCode => Object.hash(
+      runtimeType, const DeepCollectionEquality().hash(message), duration);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$NitNotificationsStateModelImplCopyWith<_$NitNotificationsStateModelImpl>
@@ -123,13 +146,19 @@ class _$NitNotificationsStateModelImpl implements _NitNotificationsStateModel {
 
 abstract class _NitNotificationsStateModel
     implements NitNotificationsStateModel {
-  const factory _NitNotificationsStateModel({final Object? message}) =
-      _$NitNotificationsStateModelImpl;
+  const factory _NitNotificationsStateModel(
+      {final Object? message,
+      final Duration? duration}) = _$NitNotificationsStateModelImpl;
 
   @override
   Object? get message;
   @override
-  @JsonKey(ignore: true)
+  Duration? get duration;
+
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$NitNotificationsStateModelImplCopyWith<_$NitNotificationsStateModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

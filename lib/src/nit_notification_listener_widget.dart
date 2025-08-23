@@ -12,8 +12,8 @@ class NitNotificationListenerWidget<NotificationClass> extends ConsumerWidget {
   });
 
   final Widget child;
-  final void Function(BuildContext context, NotificationClass notification)
-      notificationPresenter;
+  final void Function(BuildContext context, NotificationClass notification,
+      {Duration? duration}) notificationPresenter;
   final bool showNotifications;
 
   @override
@@ -26,7 +26,10 @@ class NitNotificationListenerWidget<NotificationClass> extends ConsumerWidget {
           if (context.mounted) {
             if (showNotifications) {
               notificationPresenter(
-                  context, state.message! as NotificationClass);
+                context,
+                state.message! as NotificationClass,
+                duration: state.duration,
+              );
             }
             ref
                 .read(nitNotificationsStateProvider(NotificationClass).notifier)
