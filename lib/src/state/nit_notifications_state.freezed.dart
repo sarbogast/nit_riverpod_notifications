@@ -1,5 +1,5 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -9,122 +9,28 @@ part of 'nit_notifications_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$NitNotificationsStateModel {
-  Object? get message => throw _privateConstructorUsedError;
-  Duration? get duration => throw _privateConstructorUsedError;
+  Object? get message;
+  Duration? get duration;
 
   /// Create a copy of NitNotificationsStateModel
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
   $NitNotificationsStateModelCopyWith<NitNotificationsStateModel>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class $NitNotificationsStateModelCopyWith<$Res> {
-  factory $NitNotificationsStateModelCopyWith(NitNotificationsStateModel value,
-          $Res Function(NitNotificationsStateModel) then) =
-      _$NitNotificationsStateModelCopyWithImpl<$Res,
-          NitNotificationsStateModel>;
-  @useResult
-  $Res call({Object? message, Duration? duration});
-}
-
-/// @nodoc
-class _$NitNotificationsStateModelCopyWithImpl<$Res,
-        $Val extends NitNotificationsStateModel>
-    implements $NitNotificationsStateModelCopyWith<$Res> {
-  _$NitNotificationsStateModelCopyWithImpl(this._value, this._then);
-
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
-
-  /// Create a copy of NitNotificationsStateModel
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? message = freezed,
-    Object? duration = freezed,
-  }) {
-    return _then(_value.copyWith(
-      message: freezed == message ? _value.message : message,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as Duration?,
-    ) as $Val);
-  }
-}
-
-/// @nodoc
-abstract class _$$NitNotificationsStateModelImplCopyWith<$Res>
-    implements $NitNotificationsStateModelCopyWith<$Res> {
-  factory _$$NitNotificationsStateModelImplCopyWith(
-          _$NitNotificationsStateModelImpl value,
-          $Res Function(_$NitNotificationsStateModelImpl) then) =
-      __$$NitNotificationsStateModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({Object? message, Duration? duration});
-}
-
-/// @nodoc
-class __$$NitNotificationsStateModelImplCopyWithImpl<$Res>
-    extends _$NitNotificationsStateModelCopyWithImpl<$Res,
-        _$NitNotificationsStateModelImpl>
-    implements _$$NitNotificationsStateModelImplCopyWith<$Res> {
-  __$$NitNotificationsStateModelImplCopyWithImpl(
-      _$NitNotificationsStateModelImpl _value,
-      $Res Function(_$NitNotificationsStateModelImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of NitNotificationsStateModel
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? message = freezed,
-    Object? duration = freezed,
-  }) {
-    return _then(_$NitNotificationsStateModelImpl(
-      message: freezed == message ? _value.message : message,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as Duration?,
-    ));
-  }
-}
-
-/// @nodoc
-
-class _$NitNotificationsStateModelImpl implements _NitNotificationsStateModel {
-  const _$NitNotificationsStateModelImpl({this.message, this.duration});
-
-  @override
-  final Object? message;
-  @override
-  final Duration? duration;
-
-  @override
-  String toString() {
-    return 'NitNotificationsStateModel(message: $message, duration: $duration)';
-  }
+      get copyWith =>
+          _$NitNotificationsStateModelCopyWithImpl<NitNotificationsStateModel>(
+              this as NitNotificationsStateModel, _$identity);
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$NitNotificationsStateModelImpl &&
+            other is NitNotificationsStateModel &&
             const DeepCollectionEquality().equals(other.message, message) &&
             (identical(other.duration, duration) ||
                 other.duration == duration));
@@ -134,31 +40,279 @@ class _$NitNotificationsStateModelImpl implements _NitNotificationsStateModel {
   int get hashCode => Object.hash(
       runtimeType, const DeepCollectionEquality().hash(message), duration);
 
+  @override
+  String toString() {
+    return 'NitNotificationsStateModel(message: $message, duration: $duration)';
+  }
+}
+
+/// @nodoc
+abstract mixin class $NitNotificationsStateModelCopyWith<$Res> {
+  factory $NitNotificationsStateModelCopyWith(NitNotificationsStateModel value,
+          $Res Function(NitNotificationsStateModel) _then) =
+      _$NitNotificationsStateModelCopyWithImpl;
+  @useResult
+  $Res call({Object? message, Duration? duration});
+}
+
+/// @nodoc
+class _$NitNotificationsStateModelCopyWithImpl<$Res>
+    implements $NitNotificationsStateModelCopyWith<$Res> {
+  _$NitNotificationsStateModelCopyWithImpl(this._self, this._then);
+
+  final NitNotificationsStateModel _self;
+  final $Res Function(NitNotificationsStateModel) _then;
+
   /// Create a copy of NitNotificationsStateModel
   /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? message = freezed,
+    Object? duration = freezed,
+  }) {
+    return _then(_self.copyWith(
+      message: freezed == message ? _self.message : message,
+      duration: freezed == duration
+          ? _self.duration
+          : duration // ignore: cast_nullable_to_non_nullable
+              as Duration?,
+    ));
+  }
+}
+
+/// Adds pattern-matching-related methods to [NitNotificationsStateModel].
+extension NitNotificationsStateModelPatterns on NitNotificationsStateModel {
+  /// A variant of `map` that fallback to returning `orElse`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>(
+    TResult Function(_NitNotificationsStateModel value)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel() when $default != null:
+        return $default(_that);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// Callbacks receives the raw object, upcasted.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case final Subclass2 value:
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>(
+    TResult Function(_NitNotificationsStateModel value) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel():
+        return $default(_that);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `map` that fallback to returning `null`.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case final Subclass value:
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>(
+    TResult? Function(_NitNotificationsStateModel value)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel() when $default != null:
+        return $default(_that);
+      case _:
+        return null;
+    }
+  }
+
+  /// A variant of `when` that fallback to an `orElse` callback.
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return orElse();
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>(
+    TResult Function(Object? message, Duration? duration)? $default, {
+    required TResult orElse(),
+  }) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel() when $default != null:
+        return $default(_that.message, _that.duration);
+      case _:
+        return orElse();
+    }
+  }
+
+  /// A `switch`-like method, using callbacks.
+  ///
+  /// As opposed to `map`, this offers destructuring.
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case Subclass2(:final field2):
+  ///     return ...;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>(
+    TResult Function(Object? message, Duration? duration) $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel():
+        return $default(_that.message, _that.duration);
+      case _:
+        throw StateError('Unexpected subclass');
+    }
+  }
+
+  /// A variant of `when` that fallback to returning `null`
+  ///
+  /// It is equivalent to doing:
+  /// ```dart
+  /// switch (sealedClass) {
+  ///   case Subclass(:final field):
+  ///     return ...;
+  ///   case _:
+  ///     return null;
+  /// }
+  /// ```
+
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>(
+    TResult? Function(Object? message, Duration? duration)? $default,
+  ) {
+    final _that = this;
+    switch (_that) {
+      case _NitNotificationsStateModel() when $default != null:
+        return $default(_that.message, _that.duration);
+      case _:
+        return null;
+    }
+  }
+}
+
+/// @nodoc
+
+class _NitNotificationsStateModel implements NitNotificationsStateModel {
+  const _NitNotificationsStateModel({this.message, this.duration});
+
+  @override
+  final Object? message;
+  @override
+  final Duration? duration;
+
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
+  @override
   @JsonKey(includeFromJson: false, includeToJson: false)
+  @pragma('vm:prefer-inline')
+  _$NitNotificationsStateModelCopyWith<_NitNotificationsStateModel>
+      get copyWith => __$NitNotificationsStateModelCopyWithImpl<
+          _NitNotificationsStateModel>(this, _$identity);
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _NitNotificationsStateModel &&
+            const DeepCollectionEquality().equals(other.message, message) &&
+            (identical(other.duration, duration) ||
+                other.duration == duration));
+  }
+
+  @override
+  int get hashCode => Object.hash(
+      runtimeType, const DeepCollectionEquality().hash(message), duration);
+
+  @override
+  String toString() {
+    return 'NitNotificationsStateModel(message: $message, duration: $duration)';
+  }
+}
+
+/// @nodoc
+abstract mixin class _$NitNotificationsStateModelCopyWith<$Res>
+    implements $NitNotificationsStateModelCopyWith<$Res> {
+  factory _$NitNotificationsStateModelCopyWith(
+          _NitNotificationsStateModel value,
+          $Res Function(_NitNotificationsStateModel) _then) =
+      __$NitNotificationsStateModelCopyWithImpl;
+  @override
+  @useResult
+  $Res call({Object? message, Duration? duration});
+}
+
+/// @nodoc
+class __$NitNotificationsStateModelCopyWithImpl<$Res>
+    implements _$NitNotificationsStateModelCopyWith<$Res> {
+  __$NitNotificationsStateModelCopyWithImpl(this._self, this._then);
+
+  final _NitNotificationsStateModel _self;
+  final $Res Function(_NitNotificationsStateModel) _then;
+
+  /// Create a copy of NitNotificationsStateModel
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
-  _$$NitNotificationsStateModelImplCopyWith<_$NitNotificationsStateModelImpl>
-      get copyWith => __$$NitNotificationsStateModelImplCopyWithImpl<
-          _$NitNotificationsStateModelImpl>(this, _$identity);
+  $Res call({
+    Object? message = freezed,
+    Object? duration = freezed,
+  }) {
+    return _then(_NitNotificationsStateModel(
+      message: freezed == message ? _self.message : message,
+      duration: freezed == duration
+          ? _self.duration
+          : duration // ignore: cast_nullable_to_non_nullable
+              as Duration?,
+    ));
+  }
 }
 
-abstract class _NitNotificationsStateModel
-    implements NitNotificationsStateModel {
-  const factory _NitNotificationsStateModel(
-      {final Object? message,
-      final Duration? duration}) = _$NitNotificationsStateModelImpl;
-
-  @override
-  Object? get message;
-  @override
-  Duration? get duration;
-
-  /// Create a copy of NitNotificationsStateModel
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$NitNotificationsStateModelImplCopyWith<_$NitNotificationsStateModelImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
+// dart format on

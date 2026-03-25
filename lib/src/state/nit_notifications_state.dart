@@ -24,7 +24,7 @@ class NitNotificationsState extends _$NitNotificationsState {
 }
 
 @freezed
-class NitNotificationsStateModel with _$NitNotificationsStateModel {
+abstract class NitNotificationsStateModel with _$NitNotificationsStateModel {
   const factory NitNotificationsStateModel({
     Object? message,
     Duration? duration,

@@ -10,8 +10,10 @@ class _NotifyWidget extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    ref.notifyUser<String>(message);
-    return const SizedBox.shrink();
+    return ElevatedButton(
+      onPressed: () => ref.notifyUser<String>(message),
+      child: const Text('notify'),
+    );
   }
 }
 
@@ -20,13 +22,15 @@ void main() {
     final container = ProviderContainer();
     addTearDown(container.dispose);
 
-    await tester.pumpWidget(ProviderScope(
-      parent: container,
-      child: const _NotifyWidget(message: 'ping'),
+    await tester.pumpWidget(UncontrolledProviderScope(
+      container: container,
+      child: const MaterialApp(home: _NotifyWidget(message: 'ping')),
     ));
 
+    await tester.tap(find.byType(ElevatedButton));
     await tester.pump();
 
-    expect(container.read(nitNotificationsStateProvider(String)).message, 'ping');
+    expect(
+        container.read(nitNotificationsStateProvider(String)).message, 'ping');
   });
 }

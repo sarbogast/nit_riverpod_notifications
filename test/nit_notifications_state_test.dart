@@ -8,18 +8,22 @@ void main() {
     final container = ProviderContainer();
     addTearDown(container.dispose);
 
-    await tester.pumpWidget(ProviderScope(parent: container, child: const SizedBox.shrink()));
+    await tester.pumpWidget(UncontrolledProviderScope(
+        container: container, child: const SizedBox.shrink()));
 
-    final notifier = container.read(nitNotificationsStateProvider(String).notifier);
+    final notifier =
+        container.read(nitNotificationsStateProvider(String).notifier);
 
     notifier.notifyUser('hello');
     await tester.pump();
 
-    expect(container.read(nitNotificationsStateProvider(String)).message, 'hello');
+    expect(
+        container.read(nitNotificationsStateProvider(String)).message, 'hello');
 
     notifier.resetNotifications();
     await tester.pump();
 
-    expect(container.read(nitNotificationsStateProvider(String)).message, isNull);
+    expect(
+        container.read(nitNotificationsStateProvider(String)).message, isNull);
   });
 }

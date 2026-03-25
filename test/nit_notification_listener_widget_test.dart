@@ -11,8 +11,8 @@ void main() {
 
     String? received;
 
-    await tester.pumpWidget(ProviderScope(
-      parent: container,
+    await tester.pumpWidget(UncontrolledProviderScope(
+      container: container,
       child: NitNotificationListenerWidget<String>(
         notificationPresenter: (context, notification, {duration}) {
           received = notification;

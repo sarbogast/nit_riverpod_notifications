@@ -6,173 +6,105 @@ part of 'nit_notifications_state.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$nitNotificationsStateHash() =>
-    r'9d0655fbb5f0d0fe8beb3f0ef8a177d9e7c7719e';
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
-/// Copied from Dart SDK
-class _SystemHash {
-  _SystemHash._();
-
-  static int combine(int hash, int value) {
-    // ignore: parameter_assignments
-    hash = 0x1fffffff & (hash + value);
-    // ignore: parameter_assignments
-    hash = 0x1fffffff & (hash + ((0x0007ffff & hash) << 10));
-    return hash ^ (hash >> 6);
-  }
-
-  static int finish(int hash) {
-    // ignore: parameter_assignments
-    hash = 0x1fffffff & (hash + ((0x03ffffff & hash) << 3));
-    // ignore: parameter_assignments
-    hash = hash ^ (hash >> 11);
-    return 0x1fffffff & (hash + ((0x00003fff & hash) << 15));
-  }
-}
-
-abstract class _$NitNotificationsState
-    extends BuildlessNotifier<NitNotificationsStateModel> {
-  late final Type t;
-
-  NitNotificationsStateModel build(
-    Type t,
-  );
-}
-
-/// See also [NitNotificationsState].
 @ProviderFor(NitNotificationsState)
-const nitNotificationsStateProvider = NitNotificationsStateFamily();
+final nitNotificationsStateProvider = NitNotificationsStateFamily._();
 
-/// See also [NitNotificationsState].
-class NitNotificationsStateFamily extends Family<NitNotificationsStateModel> {
-  /// See also [NitNotificationsState].
-  const NitNotificationsStateFamily();
-
-  /// See also [NitNotificationsState].
-  NitNotificationsStateProvider call(
-    Type t,
-  ) {
-    return NitNotificationsStateProvider(
-      t,
-    );
-  }
-
-  @override
-  NitNotificationsStateProvider getProviderOverride(
-    covariant NitNotificationsStateProvider provider,
-  ) {
-    return call(
-      provider.t,
-    );
-  }
-
-  static const Iterable<ProviderOrFamily>? _dependencies = null;
-
-  @override
-  Iterable<ProviderOrFamily>? get dependencies => _dependencies;
-
-  static const Iterable<ProviderOrFamily>? _allTransitiveDependencies = null;
-
-  @override
-  Iterable<ProviderOrFamily>? get allTransitiveDependencies =>
-      _allTransitiveDependencies;
-
-  @override
-  String? get name => r'nitNotificationsStateProvider';
-}
-
-/// See also [NitNotificationsState].
-class NitNotificationsStateProvider extends NotifierProviderImpl<
+final class NitNotificationsStateProvider extends $NotifierProvider<
     NitNotificationsState, NitNotificationsStateModel> {
-  /// See also [NitNotificationsState].
-  NitNotificationsStateProvider(
-    Type t,
-  ) : this._internal(
-          () => NitNotificationsState()..t = t,
-          from: nitNotificationsStateProvider,
+  NitNotificationsStateProvider._(
+      {required NitNotificationsStateFamily super.from,
+      required Type super.argument})
+      : super(
+          retry: null,
           name: r'nitNotificationsStateProvider',
-          debugGetCreateSourceHash:
-              const bool.fromEnvironment('dart.vm.product')
-                  ? null
-                  : _$nitNotificationsStateHash,
-          dependencies: NitNotificationsStateFamily._dependencies,
-          allTransitiveDependencies:
-              NitNotificationsStateFamily._allTransitiveDependencies,
-          t: t,
+          isAutoDispose: false,
+          dependencies: null,
+          $allTransitiveDependencies: null,
         );
 
-  NitNotificationsStateProvider._internal(
-    super._createNotifier, {
-    required super.name,
-    required super.dependencies,
-    required super.allTransitiveDependencies,
-    required super.debugGetCreateSourceHash,
-    required super.from,
-    required this.t,
-  }) : super.internal();
-
-  final Type t;
+  @override
+  String debugGetCreateSourceHash() => _$nitNotificationsStateHash();
 
   @override
-  NitNotificationsStateModel runNotifierBuild(
-    covariant NitNotificationsState notifier,
-  ) {
-    return notifier.build(
-      t,
-    );
+  String toString() {
+    return r'nitNotificationsStateProvider'
+        ''
+        '($argument)';
   }
 
+  @$internal
   @override
-  Override overrideWith(NitNotificationsState Function() create) {
-    return ProviderOverride(
+  NitNotificationsState create() => NitNotificationsState();
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(NitNotificationsStateModel value) {
+    return $ProviderOverride(
       origin: this,
-      override: NitNotificationsStateProvider._internal(
-        () => create()..t = t,
-        from: from,
-        name: null,
-        dependencies: null,
-        allTransitiveDependencies: null,
-        debugGetCreateSourceHash: null,
-        t: t,
-      ),
+      providerOverride: $SyncValueProvider<NitNotificationsStateModel>(value),
     );
-  }
-
-  @override
-  NotifierProviderElement<NitNotificationsState, NitNotificationsStateModel>
-      createElement() {
-    return _NitNotificationsStateProviderElement(this);
   }
 
   @override
   bool operator ==(Object other) {
-    return other is NitNotificationsStateProvider && other.t == t;
+    return other is NitNotificationsStateProvider && other.argument == argument;
   }
 
   @override
   int get hashCode {
-    var hash = _SystemHash.combine(0, runtimeType.hashCode);
-    hash = _SystemHash.combine(hash, t.hashCode);
-
-    return _SystemHash.finish(hash);
+    return argument.hashCode;
   }
 }
 
-@Deprecated('Will be removed in 3.0. Use Ref instead')
-// ignore: unused_element
-mixin NitNotificationsStateRef
-    on NotifierProviderRef<NitNotificationsStateModel> {
-  /// The parameter `t` of this provider.
-  Type get t;
-}
+String _$nitNotificationsStateHash() =>
+    r'c5bd28d23016ad2192effafc5ff40bfb400b36d0';
 
-class _NitNotificationsStateProviderElement extends NotifierProviderElement<
-    NitNotificationsState,
-    NitNotificationsStateModel> with NitNotificationsStateRef {
-  _NitNotificationsStateProviderElement(super.provider);
+final class NitNotificationsStateFamily extends $Family
+    with
+        $ClassFamilyOverride<NitNotificationsState, NitNotificationsStateModel,
+            NitNotificationsStateModel, NitNotificationsStateModel, Type> {
+  NitNotificationsStateFamily._()
+      : super(
+          retry: null,
+          name: r'nitNotificationsStateProvider',
+          dependencies: null,
+          $allTransitiveDependencies: null,
+          isAutoDispose: false,
+        );
+
+  NitNotificationsStateProvider call(
+    Type t,
+  ) =>
+      NitNotificationsStateProvider._(argument: t, from: this);
 
   @override
-  Type get t => (origin as NitNotificationsStateProvider).t;
+  String toString() => r'nitNotificationsStateProvider';
 }
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package
+
+abstract class _$NitNotificationsState
+    extends $Notifier<NitNotificationsStateModel> {
+  late final _$args = ref.$arg as Type;
+  Type get t => _$args;
+
+  NitNotificationsStateModel build(
+    Type t,
+  );
+  @$mustCallSuper
+  @override
+  void runBuild() {
+    final ref = this.ref
+        as $Ref<NitNotificationsStateModel, NitNotificationsStateModel>;
+    final element = ref.element as $ClassProviderElement<
+        AnyNotifier<NitNotificationsStateModel, NitNotificationsStateModel>,
+        NitNotificationsStateModel,
+        Object?,
+        Object?>;
+    element.handleCreate(
+        ref,
+        () => build(
+              _$args,
+            ));
+  }
+}
