@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'nit_notifications_state.dart';
@@ -9,6 +9,7 @@ part of 'nit_notifications_state.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,21 +29,27 @@ mixin _$NitNotificationsStateModel {
 
   @override
   bool operator ==(Object other) {
+    final _this = this as NitNotificationsStateModel;
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is NitNotificationsStateModel &&
-            const DeepCollectionEquality().equals(other.message, message) &&
-            (identical(other.duration, duration) ||
-                other.duration == duration));
+            const DeepCollectionEquality()
+                .equals(other.message, _this.message) &&
+            (identical(other.duration, _this.duration) ||
+                other.duration == _this.duration));
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(message), duration);
+  int get hashCode {
+    final _this = this as NitNotificationsStateModel;
+    return Object.hash(runtimeType,
+        const DeepCollectionEquality().hash(_this.message), _this.duration);
+  }
 
   @override
   String toString() {
-    return 'NitNotificationsStateModel(message: $message, duration: $duration)';
+    final _this = this as NitNotificationsStateModel;
+    return 'NitNotificationsStateModel(message: ${_this.message}, duration: ${_this.duration})';
   }
 }
 
@@ -71,7 +78,7 @@ class _$NitNotificationsStateModelCopyWithImpl<$Res>
     Object? message = freezed,
     Object? duration = freezed,
   }) {
-    return _then(_self.copyWith(
+    return _then(NitNotificationsStateModel(
       message: freezed == message ? _self.message : message,
       duration: freezed == duration
           ? _self.duration
@@ -268,8 +275,10 @@ class _NitNotificationsStateModel implements NitNotificationsStateModel {
   }
 
   @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(message), duration);
+  int get hashCode {
+    return Object.hash(
+        runtimeType, const DeepCollectionEquality().hash(message), duration);
+  }
 
   @override
   String toString() {

@@ -93,7 +93,7 @@ abstract class _$NitNotificationsState
   );
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref = this.ref
         as $Ref<NitNotificationsStateModel, NitNotificationsStateModel>;
     final element = ref.element as $ClassProviderElement<
@@ -101,7 +101,7 @@ abstract class _$NitNotificationsState
         NitNotificationsStateModel,
         Object?,
         Object?>;
-    element.handleCreate(
+    return element.handleCreate(
         ref,
         () => build(
               _$args,
